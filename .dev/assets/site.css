@@ -149,6 +149,27 @@ footer {
     object-fit: contain;
 }
 
+.tier1-paths {
+    margin: 1.5rem 0 2rem;
+    padding: 1rem;
+    border: 1px solid #d8dce2;
+    border-radius: 12px;
+}
+
+.tier1-paths img {
+    display: block;
+    width: min(100%, 680px);
+    height: auto;
+    margin: 0 auto;
+}
+
+.tier1-paths figcaption {
+    margin-top: 0.75rem;
+    color: #666;
+    font-size: 0.9em;
+    text-align: center;
+}
+
 .status-dot {
     width: 0.7rem;
     height: 0.7rem;
@@ -265,6 +286,14 @@ footer {
     }
 
     .muted {
+        color: #cccccc;
+    }
+
+    .tier1-paths {
+        border-color: #3a4655;
+    }
+
+    .tier1-paths figcaption {
         color: #cccccc;
     }
 
