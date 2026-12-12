@@ -152,8 +152,9 @@ footer {
 .tier1-paths {
     margin: 1.5rem 0 2rem;
     padding: 1rem;
-    border: 1px solid #d8dce2;
+    border: 1px solid #ddd;
     border-radius: 12px;
+    background-color: #f4f4f4;
 }
 
 .tier1-paths img {
@@ -161,7 +162,6 @@ footer {
     width: min(100%, 680px);
     height: auto;
     margin: 0 auto;
-    background-color: #f4f4f4;
 }
 
 .tier1-paths figcaption {
@@ -291,10 +291,7 @@ footer {
     }
 
     .tier1-paths {
-        border-color: #3a4655;
-    }
-
-    .tier1-paths img {
+        border-color: #444;
         background-color: #191919;
     }
 
