@@ -1,87 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
   <title id="title">AS208694 — Tiekoetter.NET network banner</title>
-  <desc id="description">Banner for AS208694 with a connected-nodes network background that adapts to light and dark mode.</desc>
+  <desc id="description">Banner for AS208694 with a connected-nodes network background in a Dracula-inspired dark palette.</desc>
 
   <style>
-    :root {
-      color-scheme: light dark;
-      --background-start: #f9fafb;
-      --background-middle: #f9fafb;
-      --background-end: #f9fafb;
-      --glow-blue: #005fc4;
-      --glow-blue-opacity: 0.08;
-      --glow-teal: #187a31;
-      --glow-teal-opacity: 0.06;
-      --connection-start: #005fc4;
-      --connection-end: #187a31;
-      --network-soft-opacity: 0.24;
-      --network-strong-opacity: 0.5;
-      --node: #005fc4;
-      --node-opacity: 0.58;
-      --headline-start: #333333;
-      --headline-end: #555555;
-      --primary-text: #333333;
-      --secondary-text: #555555;
-      --panel: #ffffff;
-      --panel-opacity: 1;
-      --panel-stroke: #dddddd;
-      --panel-stroke-opacity: 1;
-      --url-text: #005fc4;
-      --shadow: #000000;
-      --shadow-opacity: 0.12;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --background-start: #121212;
-        --background-middle: #121212;
-        --background-end: #121212;
-        --glow-blue: #66aaff;
-        --glow-blue-opacity: 0.12;
-        --glow-teal: #36c48d;
-        --glow-teal-opacity: 0.08;
-        --connection-start: #66aaff;
-        --connection-end: #36c48d;
-        --network-soft-opacity: 0.2;
-        --network-strong-opacity: 0.42;
-        --node: #66aaff;
-        --node-opacity: 0.46;
-        --headline-start: #ffffff;
-        --headline-end: #cccccc;
-        --primary-text: #ffffff;
-        --secondary-text: #cccccc;
-        --panel: #1e1e1e;
-        --panel-opacity: 1;
-        --panel-stroke: #444444;
-        --panel-stroke-opacity: 1;
-        --url-text: #66aaff;
-        --shadow: #000000;
-        --shadow-opacity: 0.45;
-      }
-    }
-
-    .background-start { stop-color: var(--background-start); }
-    .background-middle { stop-color: var(--background-middle); }
-    .background-end { stop-color: var(--background-end); }
-    .glow-blue { stop-color: var(--glow-blue); stop-opacity: var(--glow-blue-opacity); }
-    .glow-teal { stop-color: var(--glow-teal); stop-opacity: var(--glow-teal-opacity); }
-    .connection-start { stop-color: var(--connection-start); }
-    .connection-end { stop-color: var(--connection-end); }
-    .headline-start { stop-color: var(--headline-start); }
-    .headline-end { stop-color: var(--headline-end); }
+    .background-start, .background-middle, .background-end { stop-color: #21222c; }
+    .connection-start { stop-color: #bd93f9; }
+    .connection-end { stop-color: #6272a4; }
+    .headline-start { stop-color: #bd93f9; }
+    .headline-end { stop-color: #d6bcfa; }
     .asn {
       font-family: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
       font-variant-numeric: slashed-zero tabular-nums;
       font-feature-settings: "zero" 1, "tnum" 1;
     }
-    .network-soft { opacity: var(--network-soft-opacity); }
-    .network-strong { opacity: var(--network-strong-opacity); }
-    .nodes { fill: var(--node); }
-    .nodes-soft { opacity: var(--node-opacity); }
-    .panel { fill: var(--panel); fill-opacity: var(--panel-opacity); stroke: var(--panel-stroke); stroke-opacity: var(--panel-stroke-opacity); }
-    .primary-text { fill: var(--primary-text); }
-    .secondary-text { fill: var(--secondary-text); }
-    .url-text { fill: var(--url-text); }
+    .network-soft { opacity: 0.24; }
+    .network-strong { opacity: 0.5; }
+    .nodes { fill: #bd93f9; }
+    .nodes-soft { opacity: 0.58; }
+    .panel { fill: #282a36; stroke: #44475a; }
+    .primary-text { fill: #f8f8f2; }
+    .secondary-text { fill: #a4a8ba; }
+    .url-text { fill: #bd93f9; }
   </style>
 
   <defs>
@@ -90,14 +29,6 @@
       <stop class="background-middle" offset="0.5" />
       <stop class="background-end" offset="1" />
     </linearGradient>
-    <radialGradient id="glowLeft" cx="0" cy="0.5" r="0.8">
-      <stop class="glow-blue" offset="0" />
-      <stop offset="1" stop-color="#1687c9" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="glowRight" cx="1" cy="0.2" r="0.75">
-      <stop class="glow-teal" offset="0" />
-      <stop offset="1" stop-color="#32c4b2" stop-opacity="0" />
-    </radialGradient>
     <linearGradient id="connection" x1="0" y1="0" x2="1" y2="1">
       <stop class="connection-start" offset="0" />
       <stop class="connection-end" offset="1" />
@@ -114,7 +45,7 @@
       </feMerge>
     </filter>
     <filter id="textShadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="var(--shadow)" flood-opacity="var(--shadow-opacity)" />
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000000" flood-opacity="0.45" />
     </filter>
     <filter id="panelShadow" x="-10%" y="-15%" width="120%" height="130%">
       <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#000000" flood-opacity="0.1" />
@@ -122,9 +53,6 @@
   </defs>
 
   <rect width="1200" height="630" fill="url(#background)" />
-  <rect width="1200" height="630" fill="url(#glowLeft)" />
-  <rect width="1200" height="630" fill="url(#glowRight)" />
-
   <g fill="none" stroke="url(#connection)" stroke-linecap="round">
     <g class="network-soft" stroke-width="1.5">
       <path d="M-25 132 128 70 238 151 374 79 488 154" />
