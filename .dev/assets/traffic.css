@@ -169,56 +169,58 @@
             }
         }
 
-        @media (prefers-color-scheme: dark) {
-            .kpi-card,
-            .dashboard-note,
-            .chart-card,
-            .dashboard-table {
-                background-color: #2a2a2a;
-                border-color: #444;
-            }
+        .kpi-card,
+        .dashboard-note,
+        .chart-card,
+        .dashboard-table {
+            background-color: var(--dracula-raised);
+            border-color: var(--dracula-border);
+        }
 
-            .kpi-label,
-            .kpi-card .subtle,
-            .muted,
-            .chart-axis,
-            .chart-label {
-                color: #cccccc;
-                fill: #cccccc;
-            }
+        .kpi-label,
+        .kpi-card .subtle,
+        .muted,
+        .chart-axis,
+        .chart-label {
+            color: var(--dracula-muted);
+            fill: var(--dracula-muted);
+        }
 
-            .kpi-total,
-            .dashboard-table td {
-                color: #f0f0f0;
-            }
+        .kpi-total,
+        .dashboard-table td {
+            color: var(--dracula-foreground);
+        }
 
-            .dashboard-table th {
-                background-color: #242424;
-                color: #f0f0f0;
-            }
+        .dashboard-table th {
+            background-color: var(--dracula-surface);
+            color: var(--dracula-foreground);
+        }
 
-            .dashboard-table td,
-            .dashboard-table th {
-                border-bottom-color: #444;
-            }
+        .dashboard-table td,
+        .dashboard-table th {
+            border-bottom-color: var(--dracula-border);
+        }
 
-            .chart-grid {
-                stroke: #444;
-            }
+        .chart-grid {
+            stroke: var(--dracula-border);
+        }
 
-            .chart-bar {
-                fill: #66aaff;
-            }
+        .chart-bar {
+            fill: var(--dracula-purple);
+        }
 
-            .chart-bar-current {
-                fill: #9cc8ff;
-            }
+        .chart-bar-current {
+            fill: #d6bcfa;
+        }
 
-            .dashboard-note {
-                color: #cccccc;
-            }
+        .dashboard-note {
+            color: var(--dracula-foreground);
+        }
 
-            .source-warn {
-                color: #ff7676;
-            }
+        .source-ok {
+            color: var(--dracula-green);
+        }
+
+        .source-warn {
+            color: var(--dracula-red);
         }

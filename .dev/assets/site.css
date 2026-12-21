@@ -315,3 +315,148 @@ footer {
     }
 }
 
+:root {
+    color-scheme: dark;
+    --dracula-background: #21222c;
+    --dracula-surface: #282a36;
+    --dracula-raised: #343746;
+    --dracula-border: #44475a;
+    --dracula-foreground: #f8f8f2;
+    --dracula-muted: #a4a8ba;
+    --dracula-comment: #6272a4;
+    --dracula-green: #50fa7b;
+    --dracula-orange: #ffb86c;
+    --dracula-pink: #ff79c6;
+    --dracula-purple: #bd93f9;
+    --dracula-red: #ff5555;
+    --dracula-yellow: #f1fa8c;
+}
+
+* {
+    scrollbar-color: var(--dracula-purple) var(--dracula-background);
+}
+
+::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--dracula-background);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--dracula-purple);
+    border: 3px solid var(--dracula-background);
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #d6bcfa;
+}
+
+body {
+    background: var(--dracula-background);
+    color: var(--dracula-foreground);
+}
+
+.container {
+    background: var(--dracula-surface);
+    border: 1px solid var(--dracula-border);
+    box-shadow: 0 18px 55px rgba(0, 0, 0, 0.28);
+}
+
+h1 {
+    color: var(--dracula-purple);
+}
+
+h2 {
+    color: var(--dracula-foreground);
+    border-bottom: 1px solid var(--dracula-border);
+    padding-bottom: 0.35em;
+}
+
+p {
+    color: var(--dracula-foreground);
+}
+
+a {
+    color: var(--dracula-purple);
+}
+
+a:hover {
+    color: #d6bcfa;
+}
+
+code {
+    color: var(--dracula-yellow);
+    background: var(--dracula-raised);
+    border: 1px solid var(--dracula-border);
+    border-radius: 4px;
+    padding: 0.08em 0.3em;
+    overflow-wrap: anywhere;
+}
+
+.info {
+    border-color: var(--dracula-border);
+    background-color: var(--dracula-raised);
+}
+
+.connected {
+    color: var(--dracula-green);
+    border-color: var(--dracula-green);
+}
+
+.not-connected {
+    color: var(--dracula-red);
+    border-color: var(--dracula-red);
+}
+
+.details {
+    color: var(--dracula-foreground);
+    background-color: var(--dracula-raised);
+    border-color: var(--dracula-border);
+}
+
+.details.special-asn {
+    border-color: var(--dracula-orange);
+    box-shadow: 0 0 0 1px rgba(255, 184, 108, 0.24), 0 0 18px rgba(255, 184, 108, 0.14);
+}
+
+.asn-highlight {
+    color: var(--dracula-yellow);
+}
+
+.peering-table {
+    background-color: var(--dracula-surface);
+    border-color: var(--dracula-border);
+}
+
+.peering-table th {
+    color: var(--dracula-foreground);
+    background-color: var(--dracula-raised);
+}
+
+.peering-table th,
+.peering-table td {
+    border-bottom-color: var(--dracula-border);
+}
+
+.peering-table td {
+    color: var(--dracula-foreground);
+}
+
+.muted,
+.tier1-paths figcaption {
+    color: var(--dracula-muted);
+}
+
+.tier1-paths {
+    background-color: var(--dracula-raised);
+    border-color: var(--dracula-border);
+}
+
+.status-dot {
+    background: var(--dracula-green);
+}
+
